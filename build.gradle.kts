@@ -1,7 +1,6 @@
-import org.asciidoctor.gradle.jvm.AsciidoctorTask
-
 plugins {
-    id("org.asciidoctor.jvm.convert") version "3.3.2"
+    id("org.asciidoctor.jvm") version "5.2.0"
+    id("org.asciidoctor.jvm.pdf") version "5.2.0"
 }
 
 repositories {
@@ -11,25 +10,28 @@ repositories {
 version = state
 group = "com.github.dmike16.docs"
 
-tasks {
-  "asciidoctor"(AsciidoctorTask::class) {
-  	asciidoctorj {
-  		getModules().getPdf().use()
-	}
-	baseDirFollowsSourceFile()
-    sources(delegateClosureOf<PatternSet> {
-      include("curriculum-vitae-doc.adoc")
-      include("curriculum-vitae-doc-ita.adoc")
-    })
-    outputOptions({
-    	setBackends(listOf("pdf"))
-    })
-    attributes(
-      mapOf(
-        "pdf-themesdir" to "theme",
-        "pdf-theme"     to "cvdm",
-        "pdf-fontsdir"  to "fonts"
-      )
-    )
-  }
+asciidoc {
+    publications {
+        named("main") {
+            sourceSet {
+                // Replaces baseDirFollowsSourceFile()
+                baseDir.baseDirFollowsSourceFiles()
+
+                // Replaces sources { include(...) }
+                sources {
+                    include("curriculum-vitae-doc.adoc", "curriculum-vitae-doc-ita.adoc")
+                }
+
+                // Replaces attributes(mapOf(...))
+                attributes {
+                    add("pdf-themesdir", "theme")
+                    add("pdf-theme", "cvdm")
+                    add("pdf-fontsdir", "fonts")
+                }
+            }
+
+            // Automatically enables PDF support and registers the 'asciidoctorPdf' task
+            output("asciidoctorj", "pdf")
+        }
+    }
 }
