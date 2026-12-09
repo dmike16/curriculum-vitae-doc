@@ -1,8 +1,8 @@
 = Curriculum vitae et studiorum
 :author: Michele Cipolla
 :email: cipmiky@gmail.com
-:revnumber: 1.6
-:revdate: GEN 28 2024s
+:revnumber: 1.7
+:revdate: DIC 09 2026s
 :revremark: {doctitle}
 :doctype: article
 :title-page:
@@ -116,7 +116,15 @@ _Liceo Scientifico  Martin Filetico, Ceccano (FR)_
 [frame=none,grid=none, cols="1s,1,2a"]
 |===
 
-| 2024-Present (SoftStrategy SPA)
+| 2026-Present (Moongy SRL)
+|
+| *Backend Developer* +
+_Uppwise, Monza_ (as external consultant) +
+
+* Technology: Spring boot, Spring security, Spring cloud gateway, Kafka, Keycloack, Postgres 17, ElasticSearch Client Api, Java 25, Hibernate, MongoDb, Kubernetes, Helm, Azure DevOps
+* Product:  Connects business strategy to project portfolios, demand, prioritization, and resource capacity.
+
+| 2024-2026 (SoftStrategy SPA)
 |
 | *Backend Developer* +
 _Almaviva, Rome_ (as external consultant) +
@@ -211,6 +219,7 @@ _TopNetwork SPA, Tor Vergata Rome_ (as external consultant) +
 | Java
 |
 * All principal language spec.
+* Features from JavaSE 25: _Scope variable_
 * Features from JavaSE 17: _Virtual Thread_
 * Features from JavaSE 17: _Record class_, _Switch expression_
 * Features from JavaSE 17: _Record class_
@@ -228,6 +237,8 @@ _TopNetwork SPA, Tor Vergata Rome_ (as external consultant) +
 * Spring Integartion
 * Spring Data JPA
 * Spring Data Cassandra
+* Spring Data Mongo
+* Spring Claud Api Gateway
 * Spring Actuator
 * Spring REST Docs
 * Spring Shell
@@ -385,7 +396,7 @@ _TopNetwork SPA, Tor Vergata Rome_ (as external consultant) +
 
 == Interests & Additional Information
 I  play sport and in particular  soccer and tennis.
-Sometime i spend my free time studing guitar on my own.
+Sometimes I spend my free time studing guitar on my own.
 
 == Privacy
 I authorize the processing of personal data contained in my curriculum vitae 

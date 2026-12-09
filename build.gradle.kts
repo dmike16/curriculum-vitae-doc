@@ -24,9 +24,9 @@ asciidoc {
 
                 // Replaces attributes(mapOf(...))
                 attributes {
-                    add("pdf-themesdir", "theme")
+                    add("pdf-themesdir", "src/docs/asciidoc/theme")
                     add("pdf-theme", "cvdm")
-                    add("pdf-fontsdir", "fonts")
+                    add("pdf-fontsdir", "src/docs/asciidoc/fonts")
                 }
             }
 

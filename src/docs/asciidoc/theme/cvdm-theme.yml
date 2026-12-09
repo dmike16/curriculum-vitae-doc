@@ -1,3 +1,4 @@
+extends: default
 font:
   catalog:
     NotoSans:
@@ -22,21 +23,20 @@ heading:
     family: NotoSans
     size: 15
     color: #263238
-title:
-  page:
+title-page:
+  align: right
+  font:
+    family: NotoSans
+    size: 17
+    color: #263238
+  logo:
     align: right
+    image: image:cv-image.jpg[width=27%]
+  authors:
     font:
-      family: NotoSans
-      size: 17
-      color: #263238
-    logo:
-      align: right
-      image: image:cv-image.jpg[width=27%]
-    authors:
-      font:
-        size: $base_font_size
-        style: light
-    revision:
-      font:
-        size: $title_page_authors_font_size
-        style: $title_page_authors_font_style
+      size: $base_font_size
+      style: light
+  revision:
+    font:
+      size: $title_page_authors_font_size
+      style: $title_page_authors_font_style
